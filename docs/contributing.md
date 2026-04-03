@@ -59,4 +59,4 @@ To avoid an excessive workload for the maintainers of Pydantic AI, we can't acce
 - For any other model that's just a custom URL and API key, we're happy to add a one-paragraph description with a link and instructions on the URL to use
 - For any other model that requires more logic, we recommend you release your own Python package `pydantic-ai-xxx`, which depends on [`pydantic-ai-slim`](install.md#slim-install) and implements a model that inherits from our [`Model`][pydantic_ai.models.Model] ABC
 
-If you're unsure about adding a model, please [create an issue](https://github.com/pydantic/pydantic-ai/issues).
+If you're unsure about adding a model, please [create an issue](https://github.com/daharimp/pydantic-ai/issues).

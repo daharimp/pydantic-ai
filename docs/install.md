@@ -19,7 +19,7 @@ Logfire comes included with `pydantic-ai` (but not the ["slim" version](#slim-in
 
 ## Running Examples
 
-We distribute the [`pydantic_ai_examples`](https://github.com/pydantic/pydantic-ai/tree/main/examples/pydantic_ai_examples) directory as a separate PyPI package ([`pydantic-ai-examples`](https://pypi.org/project/pydantic-ai-examples/)) to make examples extremely easy to customize and run.
+We distribute the [`pydantic_ai_examples`](https://github.com/daharimp/pydantic-ai/tree/main/examples/pydantic_ai_examples) directory as a separate PyPI package ([`pydantic-ai-examples`](https://pypi.org/project/pydantic-ai-examples/)) to make examples extremely easy to customize and run.
 
 To install examples, use the `examples` optional group:
 

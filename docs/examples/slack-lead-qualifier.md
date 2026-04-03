@@ -113,7 +113,7 @@ Now when someone new (possibly you with a throwaway email) joins the Slack works
     python/uv-run -m modal deploy -m pydantic_ai_examples.slack_lead_qualifier.modal
     ```
 
-    You'll likely want to [download the code](https://github.com/pydantic/pydantic-ai/tree/main/examples/pydantic_ai_examples/slack_lead_qualifier) first, put it in a new repo, and then do [continuous deployment](https://modal.com/docs/guide/continuous-deployment#github-actions) using GitHub Actions.
+    You'll likely want to [download the code](https://github.com/daharimp/pydantic-ai/tree/main/examples/pydantic_ai_examples/slack_lead_qualifier) first, put it in a new repo, and then do [continuous deployment](https://modal.com/docs/guide/continuous-deployment#github-actions) using GitHub Actions.
 
     Don't forget to update the Slack event request URL to the new persistent URL! You'll also want to modify the [instructions for the agent](#agent) to your own situation.
 

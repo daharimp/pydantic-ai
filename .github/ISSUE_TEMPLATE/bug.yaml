@@ -16,9 +16,9 @@ body:
       label: Initial Checks
       description: Just making sure we're on the same page.
       options:
-        - label: I'm using the [latest version](https://github.com/pydantic/pydantic-ai/releases/latest) of Pydantic AI
+        - label: I'm using the [latest version](https://github.com/daharimp/pydantic-ai/releases/latest) of Pydantic AI
           required: true
-        - label: I've searched for my issue in [the issue tracker](https://github.com/pydantic/pydantic-ai/issues) before opening this issue
+        - label: I've searched for my issue in [the issue tracker](https://github.com/daharimp/pydantic-ai/issues) before opening this issue
           required: true
 
   - type: textarea

@@ -1,14 +1,14 @@
 # clai
 
-[![CI](https://github.com/pydantic/pydantic-ai/actions/workflows/ci.yml/badge.svg?event=push)](https://github.com/pydantic/pydantic-ai/actions/workflows/ci.yml?query=branch%3Amain)
-[![Coverage](https://coverage-badge.samuelcolvin.workers.dev/pydantic/pydantic-ai.svg)](https://coverage-badge.samuelcolvin.workers.dev/redirect/pydantic/pydantic-ai)
+[![CI](https://github.com/daharimp/pydantic-ai/actions/workflows/ci.yml/badge.svg?event=push)](https://github.com/daharimp/pydantic-ai/actions/workflows/ci.yml?query=branch%3Amain)
+[![Coverage](https://coverage-badge.samuelcolvin.workers.dev/daharimp/pydantic-ai.svg)](https://coverage-badge.samuelcolvin.workers.dev/redirect/daharimp/pydantic-ai)
 [![PyPI](https://img.shields.io/pypi/v/clai.svg)](https://pypi.python.org/pypi/clai)
-[![versions](https://img.shields.io/pypi/pyversions/clai.svg)](https://github.com/pydantic/pydantic-ai)
-[![license](https://img.shields.io/github/license/pydantic/pydantic-ai.svg?v)](https://github.com/pydantic/pydantic-ai/blob/main/LICENSE)
+[![versions](https://img.shields.io/pypi/pyversions/clai.svg)](https://github.com/daharimp/pydantic-ai)
+[![license](https://img.shields.io/github/license/daharimp/pydantic-ai.svg?v)](https://github.com/daharimp/pydantic-ai/blob/main/LICENSE)
 
 (pronounced "clay")
 
-Command line interface to chat to LLMs, part of the [Pydantic AI project](https://github.com/pydantic/pydantic-ai).
+Command line interface to chat to LLMs, part of the [Pydantic AI project](https://github.com/daharimp/pydantic-ai).
 
 ## Usage
 

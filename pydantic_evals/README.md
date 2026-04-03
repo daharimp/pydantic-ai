@@ -1,10 +1,10 @@
 # Pydantic Evals
 
-[![CI](https://github.com/pydantic/pydantic-ai/actions/workflows/ci.yml/badge.svg?event=push)](https://github.com/pydantic/pydantic-ai/actions/workflows/ci.yml?query=branch%3Amain)
-[![Coverage](https://coverage-badge.samuelcolvin.workers.dev/pydantic/pydantic-ai.svg)](https://coverage-badge.samuelcolvin.workers.dev/redirect/pydantic/pydantic-ai)
+[![CI](https://github.com/daharimp/pydantic-ai/actions/workflows/ci.yml/badge.svg?event=push)](https://github.com/daharimp/pydantic-ai/actions/workflows/ci.yml?query=branch%3Amain)
+[![Coverage](https://coverage-badge.samuelcolvin.workers.dev/daharimp/pydantic-ai.svg)](https://coverage-badge.samuelcolvin.workers.dev/redirect/daharimp/pydantic-ai)
 [![PyPI](https://img.shields.io/pypi/v/pydantic-evals.svg)](https://pypi.python.org/pypi/pydantic-evals)
-[![python versions](https://img.shields.io/pypi/pyversions/pydantic-evals.svg)](https://github.com/pydantic/pydantic-ai)
-[![license](https://img.shields.io/github/license/pydantic/pydantic-ai.svg)](https://github.com/pydantic/pydantic-ai/blob/main/LICENSE)
+[![python versions](https://img.shields.io/pypi/pyversions/pydantic-evals.svg)](https://github.com/daharimp/pydantic-ai)
+[![license](https://img.shields.io/github/license/daharimp/pydantic-ai.svg)](https://github.com/daharimp/pydantic-ai/blob/main/LICENSE)
 
 This is a library for evaluating non-deterministic (or "stochastic") functions in Python. It provides a simple,
 Pythonic interface for defining and running stochastic functions, and analyzing the results of running those functions.
